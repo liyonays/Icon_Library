@@ -1,0 +1,12 @@
+PORT=4000
+MONGODB_URI=mongodb+srv://jocode372:<db_password>@cluster0.j1ufl.mongodb.net/?appName=Cluster0
+MONGODB_URI_ONLINE=mongodb+srv://jocode372:<db_password>@cluster0.j1ufl.mongodb.net/?appName=Cluster0
+JWT_SECRET=change_me
+TOKEN_EXPIRES_IN=1d
+ADMIN_INITIAL_PASSWORD=admin123
+CLIENT_ORIGIN=http://localhost:5173,http://localhost:3000
+PUBLIC_BASE_URL=http://localhost:4000
+CLOUDINARY_CLOUD_NAME=dymgq7pdx
+CLOUDINARY_API_KEY=952251389429857
+CLOUDINARY_API_SECRET=waag1h4u4Nonk5LkpyhCf7b1W2M
+CLOUDINARY_URL=cloudinary://952251389429857:waag1h4u4Nonk5LkpyhCf7b1W2M@dymgq7pdx
